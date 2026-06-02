@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+venv/
+data/raw_apk/**/*.apk
+data/decoded/**
+data/models/**

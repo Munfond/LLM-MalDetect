@@ -1,0 +1,16 @@
+paths:
+  raw_apk: data/raw_apk
+  decoded: data/decoded
+  features: data/features
+  prompts: data/prompts
+
+feature_selection:
+  top_k: 300
+
+strings:
+  max_strings_per_app: 500
+  max_string_length: 300
+
+labeling:
+  malicious_vt_threshold: 10
+  benign_vt_threshold: 0
